@@ -1,0 +1,132 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container{
+    max-width: 1100px;
+    margin: auto;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.navbar .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-img{
+    flex: 1;
+    text-align: center;
+}
+
+.hero-img img{
+    width: 100%;
+    max-width: 400px;
+}
+
+section{
+    padding: 40px;
+}
+
+.cards{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card{
+    flex: 1;
+    min-width: 200px;
+    padding: 20px;
+    background: #f2f2f2;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card img{
+    width: 80px;
+}
+
+.destinations img{
+    width: 200px;
+    border-radius: 10px;
+}
+
+.brands{
+    margin: 60px 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.brands img{
+    width: 100px;
+}
+
+.newsletter{
+    margin: 80px 0;
+    text-align: center;
+}
+
+.newsletter input{
+    padding: 10px;
+    width: 250px;
+}
+
+.newsletter button{
+    padding: 10px 20px;
+}
+
+.testimonials .cards{
+    justify-content: center;
+}
+
+.testimonials img{
+    width: 60px;
+    border-radius: 50%;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: white;
+}
+
+@media (max-width: 768px){
+    section{
+        padding: 20px;
+    }
+    .hero,
+    .cards,
+    .navbar{
+        flex-direction: column;
+        align-items: center;
+    }
+    .hero-imgimg{
+        max-width: 300px;
+    }
+}
